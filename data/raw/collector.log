@@ -229,3 +229,7 @@
 2026-12-13 19:50:36,088 INFO Saved 457 stations -> data/raw/2026-12-13/1950.csv.gz
 2026-12-13 20:01:03,042 INFO Saved 457 stations -> data/raw/2026-12-13/2001.csv.gz
 2026-12-13 20:10:36,343 INFO Saved 457 stations -> data/raw/2026-12-13/2010.csv.gz
+2026-12-13 20:21:47,183 ERROR Attempt 1 failed: HTTPSConnectionPool(host='download.data.grandlyon.com', port=443): Max retries exceeded with url: /ws/rdata/jcd_jcdecaux.jcdvelov/all.json?maxfeatures=-1&start=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='download.data.grandlyon.com', port=443) at 0x735cbf97d940>, 'Connection to download.data.grandlyon.com timed out. (connect timeout=60)'))
+2026-12-13 20:23:07,331 ERROR Attempt 2 failed: HTTPSConnectionPool(host='download.data.grandlyon.com', port=443): Max retries exceeded with url: /ws/rdata/jcd_jcdecaux.jcdvelov/all.json?maxfeatures=-1&start=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='download.data.grandlyon.com', port=443) at 0x735cbf9d75c0>, 'Connection to download.data.grandlyon.com timed out. (connect timeout=60)'))
+2026-12-13 20:24:27,486 ERROR Attempt 3 failed: HTTPSConnectionPool(host='download.data.grandlyon.com', port=443): Max retries exceeded with url: /ws/rdata/jcd_jcdecaux.jcdvelov/all.json?maxfeatures=-1&start=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='download.data.grandlyon.com', port=443) at 0x735cbff24a40>, 'Connection to download.data.grandlyon.com timed out. (connect timeout=60)'))
+2026-12-13 20:24:47,486 ERROR GAP: snapshot missed at 2026-12-13T20:24:47.486503+00:00
