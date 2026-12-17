@@ -980,3 +980,4 @@
 2026-12-17 21:05:31,865 ERROR GAP: snapshot missed at 2026-12-17T21:05:31.865060+00:00
 2026-12-17 21:10:43,574 INFO Saved 472 stations -> data/raw/2026-12-17/2110.csv.gz
 2026-12-17 21:20:52,012 INFO Saved 472 stations -> data/raw/2026-12-17/2120.csv.gz
+2026-12-17 21:30:58,413 INFO Saved 472 stations -> data/raw/2026-12-17/2130.csv.gz
