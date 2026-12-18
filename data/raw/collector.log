@@ -1016,3 +1016,7 @@
 2026-12-18 00:11:07,536 ERROR Attempt 2 failed: 404 Client Error: Not Found for url: https://download.data.grandlyon.com/ws/rdata/jcd_jcdecaux.jcdvelov/all.json?maxfeatures=-1&start=1
 2026-12-18 00:11:28,129 ERROR Attempt 3 failed: 404 Client Error: Not Found for url: https://download.data.grandlyon.com/ws/rdata/jcd_jcdecaux.jcdvelov/all.json?maxfeatures=-1&start=1
 2026-12-18 00:11:48,131 ERROR GAP: snapshot missed at 2026-12-18T00:11:48.131040+00:00
+2026-12-18 00:20:45,317 ERROR Attempt 1 failed: 404 Client Error: Not Found for url: https://download.data.grandlyon.com/ws/rdata/jcd_jcdecaux.jcdvelov/all.json?maxfeatures=-1&start=1
+2026-12-18 00:21:05,819 ERROR Attempt 2 failed: 404 Client Error: Not Found for url: https://download.data.grandlyon.com/ws/rdata/jcd_jcdecaux.jcdvelov/all.json?maxfeatures=-1&start=1
+2026-12-18 00:22:26,110 ERROR Attempt 3 failed: HTTPSConnectionPool(host='download.data.grandlyon.com', port=443): Read timed out. (read timeout=60)
+2026-12-18 00:22:46,110 ERROR GAP: snapshot missed at 2026-12-18T00:22:46.110843+00:00
