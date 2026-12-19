@@ -1244,3 +1244,4 @@
 2026-12-19 00:32:16,167 ERROR Attempt 3 failed: 404 Client Error: Not Found for url: https://download.data.grandlyon.com/ws/rdata/jcd_jcdecaux.jcdvelov/all.json?maxfeatures=-1&start=1
 2026-12-19 00:32:36,168 ERROR GAP: snapshot missed at 2026-12-19T00:32:36.168224+00:00
 2026-12-19 00:40:43,806 INFO Saved 472 stations -> data/raw/2026-12-19/0040.csv.gz
+2026-12-19 00:50:45,439 INFO Saved 472 stations -> data/raw/2026-12-19/0050.csv.gz
