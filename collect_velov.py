@@ -81,7 +81,8 @@ def short_names(row):
 
 
 def fetch_snapshot():
-    r = requests.get(URL, params=PARAMS, timeout=60)
+    # short connect timeout: a dead connection fails fast and we retry sooner
+    r = requests.get(URL, params=PARAMS, timeout=(10, 60))
     r.raise_for_status()
     data = r.json()
 
@@ -158,7 +159,8 @@ def save(rows):
 
 
 def collect_once():
-    for attempt in range(3):                      # 3 tries before giving up
+    waits = [5, 10, 20, 30, 45, 60]                # pauses between tries (seconds)
+    for attempt in range(len(waits) + 1):          # up to 7 tries, about 4 minutes
         try:
             rows = fetch_snapshot()
             path = save(rows)
@@ -166,7 +168,8 @@ def collect_once():
             return True
         except Exception as e:
             logging.error("Attempt %d failed: %s", attempt + 1, e)
-            time.sleep(20)
+            if attempt < len(waits):
+                time.sleep(waits[attempt])
     logging.error("GAP: snapshot missed at %s", datetime.now(timezone.utc).isoformat())
     return False
 
@@ -191,8 +194,9 @@ def main():
     )
 
     if args.once:
-        collect_once()
-        return
+        ok = collect_once()
+        # exit code 1 makes the GitHub run red, so a missed snapshot is visible
+        raise SystemExit(0 if ok else 1)
 
     period = args.interval * 60
     logging.info("Collector started, every %.1f min. Stop with Ctrl+C.", args.interval)
