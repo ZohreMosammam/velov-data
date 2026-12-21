@@ -1712,3 +1712,7 @@
 2026-12-21 00:07:27,719 ERROR Attempt 2 failed: HTTPSConnectionPool(host='download.data.grandlyon.com', port=443): Max retries exceeded with url: /ws/rdata/jcd_jcdecaux.jcdvelov/all.json?maxfeatures=-1&start=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='download.data.grandlyon.com', port=443) at 0x7fe06e64f800>, 'Connection to download.data.grandlyon.com timed out. (connect timeout=60)'))
 2026-12-21 00:08:47,878 ERROR Attempt 3 failed: HTTPSConnectionPool(host='download.data.grandlyon.com', port=443): Max retries exceeded with url: /ws/rdata/jcd_jcdecaux.jcdvelov/all.json?maxfeatures=-1&start=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='download.data.grandlyon.com', port=443) at 0x7fe06eda8e30>, 'Connection to download.data.grandlyon.com timed out. (connect timeout=60)'))
 2026-12-21 00:09:07,878 ERROR GAP: snapshot missed at 2026-12-21T00:09:07.878509+00:00
+2026-12-21 00:10:49,896 ERROR Attempt 1 failed: 404 Client Error: Not Found for url: https://download.data.grandlyon.com/ws/rdata/jcd_jcdecaux.jcdvelov/all.json?maxfeatures=-1&start=1
+2026-12-21 00:11:10,523 ERROR Attempt 2 failed: 404 Client Error: Not Found for url: https://download.data.grandlyon.com/ws/rdata/jcd_jcdecaux.jcdvelov/all.json?maxfeatures=-1&start=1
+2026-12-21 00:11:31,142 ERROR Attempt 3 failed: 404 Client Error: Not Found for url: https://download.data.grandlyon.com/ws/rdata/jcd_jcdecaux.jcdvelov/all.json?maxfeatures=-1&start=1
+2026-12-21 00:11:51,143 ERROR GAP: snapshot missed at 2026-12-21T00:11:51.143587+00:00
