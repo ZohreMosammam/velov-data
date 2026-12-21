@@ -15,7 +15,7 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 9
     steps:
       - name: Get the repository
         uses: actions/checkout@v4
@@ -32,6 +32,7 @@ jobs:
         run: python collect_velov.py --once --snapshot-files
 
       - name: Save the snapshot in the repository
+        if: always()                # also save the log when the snapshot failed
         run: |
           git config user.name "velov-bot"
           git config user.email "velov-bot@users.noreply.github.com"
