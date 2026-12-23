@@ -2300,3 +2300,4 @@
 2026-12-23 00:09:15,268 ERROR GAP: snapshot missed at 2026-12-23T00:09:15.268374+00:00
 2026-12-23 00:11:51,623 ERROR Attempt 1 failed: HTTPSConnectionPool(host='download.data.grandlyon.com', port=443): Read timed out. (read timeout=60)
 2026-12-23 00:12:10,174 INFO Saved 472 stations -> data/raw/2026-12-23/0012.csv.gz
+2026-12-23 00:20:49,023 INFO Saved 472 stations -> data/raw/2026-12-23/0020.csv.gz
