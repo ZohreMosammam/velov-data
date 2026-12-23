@@ -2298,3 +2298,5 @@
 2026-12-23 00:07:14,714 ERROR Attempt 6 failed: 404 Client Error: Not Found for url: https://download.data.grandlyon.com/ws/rdata/jcd_jcdecaux.jcdvelov/all.json?maxfeatures=-1&start=1
 2026-12-23 00:09:15,268 ERROR Attempt 7 failed: HTTPSConnectionPool(host='download.data.grandlyon.com', port=443): Read timed out. (read timeout=60)
 2026-12-23 00:09:15,268 ERROR GAP: snapshot missed at 2026-12-23T00:09:15.268374+00:00
+2026-12-23 00:11:51,623 ERROR Attempt 1 failed: HTTPSConnectionPool(host='download.data.grandlyon.com', port=443): Read timed out. (read timeout=60)
+2026-12-23 00:12:10,174 INFO Saved 472 stations -> data/raw/2026-12-23/0012.csv.gz
