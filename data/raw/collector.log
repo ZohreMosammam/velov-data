@@ -2623,3 +2623,5 @@
 2026-12-24 00:01:39,250 INFO Saved 472 stations -> data/raw/2026-12-24/0001.csv.gz
 2026-12-24 00:10:55,885 INFO Saved 472 stations -> data/raw/2026-12-24/0010.csv.gz
 2026-12-24 00:20:54,818 INFO Saved 472 stations -> data/raw/2026-12-24/0020.csv.gz
+2026-12-24 00:32:09,342 ERROR Attempt 1 failed: HTTPSConnectionPool(host='download.data.grandlyon.com', port=443): Read timed out. (read timeout=60)
+2026-12-24 00:32:22,162 INFO Saved 472 stations -> data/raw/2026-12-24/0032.csv.gz
