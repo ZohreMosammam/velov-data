@@ -2933,3 +2933,11 @@
 2026-12-25 00:23:57,712 ERROR Attempt 6 failed: HTTPSConnectionPool(host='download.data.grandlyon.com', port=443): Max retries exceeded with url: /ws/rdata/jcd_jcdecaux.jcdvelov/all.json?maxfeatures=-1&start=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='download.data.grandlyon.com', port=443) at 0x7f2ad2714590>, 'Connection to download.data.grandlyon.com timed out. (connect timeout=10)'))
 2026-12-25 00:25:07,885 ERROR Attempt 7 failed: HTTPSConnectionPool(host='download.data.grandlyon.com', port=443): Max retries exceeded with url: /ws/rdata/jcd_jcdecaux.jcdvelov/all.json?maxfeatures=-1&start=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='download.data.grandlyon.com', port=443) at 0x7f2ad2714ec0>, 'Connection to download.data.grandlyon.com timed out. (connect timeout=10)'))
 2026-12-25 00:25:07,885 ERROR GAP: snapshot missed at 2026-12-25T00:25:07.885577+00:00
+2026-12-25 00:31:06,652 ERROR Attempt 1 failed: 404 Client Error: Not Found for url: https://download.data.grandlyon.com/ws/rdata/jcd_jcdecaux.jcdvelov/all.json?maxfeatures=-1&start=1
+2026-12-25 00:31:12,277 ERROR Attempt 2 failed: 404 Client Error: Not Found for url: https://download.data.grandlyon.com/ws/rdata/jcd_jcdecaux.jcdvelov/all.json?maxfeatures=-1&start=1
+2026-12-25 00:31:22,890 ERROR Attempt 3 failed: 404 Client Error: Not Found for url: https://download.data.grandlyon.com/ws/rdata/jcd_jcdecaux.jcdvelov/all.json?maxfeatures=-1&start=1
+2026-12-25 00:31:43,509 ERROR Attempt 4 failed: 404 Client Error: Not Found for url: https://download.data.grandlyon.com/ws/rdata/jcd_jcdecaux.jcdvelov/all.json?maxfeatures=-1&start=1
+2026-12-25 00:32:14,155 ERROR Attempt 5 failed: 404 Client Error: Not Found for url: https://download.data.grandlyon.com/ws/rdata/jcd_jcdecaux.jcdvelov/all.json?maxfeatures=-1&start=1
+2026-12-25 00:32:59,804 ERROR Attempt 6 failed: 404 Client Error: Not Found for url: https://download.data.grandlyon.com/ws/rdata/jcd_jcdecaux.jcdvelov/all.json?maxfeatures=-1&start=1
+2026-12-25 00:34:00,434 ERROR Attempt 7 failed: 404 Client Error: Not Found for url: https://download.data.grandlyon.com/ws/rdata/jcd_jcdecaux.jcdvelov/all.json?maxfeatures=-1&start=1
+2026-12-25 00:34:00,435 ERROR GAP: snapshot missed at 2026-12-25T00:34:00.435901+00:00
