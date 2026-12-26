@@ -3282,3 +3282,10 @@
 2026-12-26 00:15:28,518 ERROR Attempt 6 failed: 404 Client Error: Not Found for url: https://download.data.grandlyon.com/ws/rdata/jcd_jcdecaux.jcdvelov/all.json?maxfeatures=-1&start=1
 2026-12-26 00:16:29,020 ERROR Attempt 7 failed: 404 Client Error: Not Found for url: https://download.data.grandlyon.com/ws/rdata/jcd_jcdecaux.jcdvelov/all.json?maxfeatures=-1&start=1
 2026-12-26 00:16:29,021 ERROR GAP: snapshot missed at 2026-12-26T00:16:29.021321+00:00
+2026-12-26 00:21:47,016 ERROR Attempt 1 failed: HTTPSConnectionPool(host='download.data.grandlyon.com', port=443): Read timed out. (read timeout=60)
+2026-12-26 00:22:52,378 ERROR Attempt 2 failed: HTTPSConnectionPool(host='download.data.grandlyon.com', port=443): Read timed out. (read timeout=60)
+2026-12-26 00:23:02,977 ERROR Attempt 3 failed: 404 Client Error: Not Found for url: https://download.data.grandlyon.com/ws/rdata/jcd_jcdecaux.jcdvelov/all.json?maxfeatures=-1&start=1
+2026-12-26 00:23:23,394 ERROR Attempt 4 failed: 404 Client Error: Not Found for url: https://download.data.grandlyon.com/ws/rdata/jcd_jcdecaux.jcdvelov/all.json?maxfeatures=-1&start=1
+2026-12-26 00:23:53,793 ERROR Attempt 5 failed: 404 Client Error: Not Found for url: https://download.data.grandlyon.com/ws/rdata/jcd_jcdecaux.jcdvelov/all.json?maxfeatures=-1&start=1
+2026-12-26 00:24:39,213 ERROR Attempt 6 failed: 404 Client Error: Not Found for url: https://download.data.grandlyon.com/ws/rdata/jcd_jcdecaux.jcdvelov/all.json?maxfeatures=-1&start=1
+2026-12-26 00:25:39,842 INFO Saved 472 stations -> data/raw/2026-12-26/0025.csv.gz
