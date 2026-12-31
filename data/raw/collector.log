@@ -4912,3 +4912,4 @@
 2026-12-31 00:21:28,156 ERROR Attempt 4 failed: 404 Client Error: Not Found for url: https://download.data.grandlyon.com/ws/rdata/jcd_jcdecaux.jcdvelov/all.json?maxfeatures=-1&start=1
 2026-12-31 00:21:58,561 ERROR Attempt 5 failed: 404 Client Error: Not Found for url: https://download.data.grandlyon.com/ws/rdata/jcd_jcdecaux.jcdvelov/all.json?maxfeatures=-1&start=1
 2026-12-31 00:22:44,307 INFO Saved 472 stations -> data/raw/2026-12-31/0022.csv.gz
+2026-12-31 00:31:07,740 INFO Saved 472 stations -> data/raw/2026-12-31/0031.csv.gz
